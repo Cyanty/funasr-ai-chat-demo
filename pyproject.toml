@@ -1,0 +1,41 @@
+[project]
+name = "funasr-ai-chat-demo"
+version = "0.1.0"
+description = "A demo project showcasing a conversational AI assistant that uses FunASR for accurate speech recognition."
+requires-python = ">=3.12"
+readme = "README.md"
+license = {file = "LICENSE"}
+authors = [
+    {name = "Cyanty", email = "liucaiyu96@gmail.com"},
+]
+keywords = [
+    "speech-recognition",
+    "funasr",
+    "ai-assistant",
+    "voice-ai",
+    "conversational-ai",
+    "asr",
+]
+
+dependencies = [
+    "fastapi==0.115.11",
+    "funasr==1.2.4",
+    "keyboard==0.13.5",
+    "numpy==2.0.2",
+    "pyaudio>=0.2.14",
+    "pyopenssl>=25.3.0",
+    "python-dotenv==1.0.1",
+    "requests==2.32.3",
+    "rich>=14.2.0",
+    "soundfile==0.13.1",
+    "torch>=2.9.1",
+    "torchaudio>=2.9.1",
+    "uvicorn==0.34.0",
+    "websockets==15.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/Cyanty/funasr-ai-chat-demo"
+Documentation = "https://github.com/Cyanty/funasr-ai-chat-demo#readme"
+Repository = "https://github.com/Cyanty/funasr-ai-chat-demo.git"
+Issues = "https://github.com/Cyanty/funasr-ai-chat-demo/issues"
